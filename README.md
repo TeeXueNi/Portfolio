@@ -1,6 +1,6 @@
 # Tee Xue Ni · Portfolio
 
-A game-themed personal portfolio for a Computer Science (Artificial Intelligence) graduate from Multimedia University. Built with Next.js, React, TypeScript and Tailwind CSS.
+A personal portfolio built with Next.js, React, TypeScript and Tailwind CSS.
 
 ![Hero section: name, intro, and headline stats](docs/hero.png)
 
@@ -20,17 +20,10 @@ The site reads like a game, from the boot screen to the last save point.
 | --- | --- |
 | **Boot** | Name, a typing terminal line and headline stats |
 | **Player profile** | Photo card, education and a skill tree |
-| **Quest log** | Projects in a horizontal scroller that pins to the screen while you scroll |
+| **Quest log** | Projects in a horizontal scroller |
 | **Player stats** | Interactive charts: how my time is split by age, plus movie and album genres |
 | **Save points** | A timeline of study and work |
-| **Contact** | Click-to-copy email and links |
-
-A few details:
-
-- **Responsive.** The project scroller scales to fit short screens and turns into a vertical stack on phones.
-- **Respects reduced motion.** With `prefers-reduced-motion` on, pinned scrolling and decorative animations switch off.
-- **Hand-built charts.** The charts are plain SVG, using d3-shape for the curves. They have hover states and screen-reader labels.
-- **Content kept apart from code.** All text and data live in one file, so updating the site doesn't touch any components.
+| **Contact** | Email and links |
 
 ## Tech stack
 
@@ -73,16 +66,3 @@ src/
 public/me.jpg        profile photo
 docs/                README screenshots
 ```
-
-## Editing content
-
-- **Text, projects, timeline and chart data:** all in `src/data/profile.ts`.
-- **Theme colours:** the `--color-*` variables at the top of `src/app/globals.css`. The accent colour is `--color-accent`.
-
-## Deploying
-
-The site is set up for [Vercel](https://vercel.com/). Import the repository at [vercel.com/new](https://vercel.com/new). Vercel detects Next.js on its own, so no configuration is needed, and every push to `main` redeploys.
-
-## Credits
-
-The game theme was inspired by [qzq.at](https://www.qzq.at/). The photo and personal content in this repository are mine; please don't reuse them.
