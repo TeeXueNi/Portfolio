@@ -2,7 +2,7 @@
 
 A personal portfolio built with Next.js, React, TypeScript and Tailwind CSS.
 
-**Live site: [suenpotfolio.vercel.app](https://suenpotfolio.vercel.app/)**
+**Live site: [teexueni.vercel.app](https://teexueni.vercel.app/)**
 
 ![Hero section: name, intro, and headline stats](docs/hero.png)
 
